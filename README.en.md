@@ -1,10 +1,12 @@
-# Open Video Works
+# Free Video Prompts
 
 [中文](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-Finished videos published with the method used to make them. Each clip sits next to the prompt written for it.
+Free, open-source prompts for making videos.
 
-Work like this should be public. Seeing the result and the method together is what makes it possible to learn from someone else. These are pieces I have already finished and released. The prompts are kept as they were written. More will be added: videos made with code, stored with that code, and a separate section for teaching.
+Copy a prompt and send it to Muse to generate a video. The MP4 in the same folder is what that prompt produced, so you can compare the picture. The prompts and the finished videos are free to download.
+
+The prompts are published so other people can study them and make the video themselves. A finished clip alone does not show the method. More will be added: videos made with code, stored with that code, and a separate section for teaching.
 
 ## How to use one
 
