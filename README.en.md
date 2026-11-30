@@ -54,8 +54,7 @@ These are single-person shots with no cuts. The emphasis is the face, the eyes, 
 
 `with-audio/` holds the cuts after voice or music was added. There is no prompt in these folders. To generate the picture yourself, copy a prompt from `muse-direct/` and send it to Muse.
 
-- [Landscape reel](with-audio/landscape-reel): about 20 seconds, 16:9. Several landscape portraits cut together, with voice. The highland road and the high collar are in it.
-- [Portrait reel](with-audio/portrait-reel): the same cut placed in a 9:16 frame, with black bars above and below, and with voice.
+- [One reel, landscape and portrait](with-audio/muse-reel): the same voiced cut. `landscape.mp4` is 16:9, about 20 seconds, several landscape portraits cut together, including the highland road and the high collar. `portrait.mp4` is that same cut in a 9:16 frame, with black bars above and below.
 - [Face close-up](with-audio/face-close-up): vertical. The eyes lower, then she smiles slightly. With voice.
 - [Guilin landscape](with-audio/guilin-landscape): the mountains and river after the train leaves the tunnel, with background music. The picture belongs with the prompt in [Out of the tunnel](muse-direct/documentary/08-train-tunnel).
 

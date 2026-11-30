@@ -54,8 +54,7 @@
 
 `with-audio/` 里是已经配过音、或加过背景音乐的成片。这里没有提示词。要自己生成画面，还是去上面的 `muse-direct/` 复制提示词，发给 Muse。
 
-- [横屏合集](with-audio/landscape-reel)：约 20 秒，16:9。几条横屏人像接在一起，带配音。里面看得到高原公路和中式立领。
-- [竖屏合集](with-audio/portrait-reel)：同一条内容放进 9:16，画面上下留黑边，带配音。
+- [同一条合集，横屏和竖屏](with-audio/muse-reel)：内容相同，都带配音。`landscape.mp4` 是 16:9，约 20 秒，几条横屏人像接在一起，里面有高原公路和中式立领。`portrait.mp4` 是同一条放进 9:16，画面上下留黑边。
 - [面部特写](with-audio/face-close-up)：竖屏。从目光垂下到浅浅一笑，带配音。
 - [桂林山水](with-audio/guilin-landscape)：列车驶出隧道之后的山河，加了背景音乐。画面对应 [列车冲出隧道](muse-direct/documentary/08-train-tunnel) 那条提示词。
 
