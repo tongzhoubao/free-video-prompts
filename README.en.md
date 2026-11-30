@@ -50,6 +50,15 @@ These are single-person shots with no cuts. The emphasis is the face, the eyes, 
 
 - [From the dressing room to the stage](muse-direct/stage/07-backstage-to-stage): a timed sequence. The mirror, the clothes, the corridor, a pause in the wings, then the lights and the step onto the stage. The same person and the same costume, from a dark room into the light.
 
+## After the sound is added
+
+`with-audio/` holds the cuts after voice or music was added. There is no prompt in these folders. To generate the picture yourself, copy a prompt from `muse-direct/` and send it to Muse.
+
+- [Landscape reel](with-audio/landscape-reel): about 20 seconds, 16:9. Several landscape portraits cut together, with voice. The highland road and the high collar are in it.
+- [Portrait reel](with-audio/portrait-reel): the same cut placed in a 9:16 frame, with black bars above and below, and with voice.
+- [Face close-up](with-audio/face-close-up): vertical. The eyes lower, then she smiles slightly. With voice.
+- [Guilin landscape](with-audio/guilin-landscape): the mountains and river after the train leaves the tunnel, with background music. The picture belongs with the prompt in [Out of the tunnel](muse-direct/documentary/08-train-tunnel).
+
 ## Coming later
 
 - `code-generated/`: videos made with code, kept in the same place as that code
