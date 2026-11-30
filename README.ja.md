@@ -8,6 +8,30 @@
 
 作り方を公開しているのは、見て学ぶだけでなく、自分でも作れるようにするためです。完成映像だけでは方法が分かりません。今後も追加します。コードで作った映像はそのコードと一緒に、解説や授業の映像は別の欄に入れます。
 
+## 画面
+
+下のフレームは完成映像から切り出したものです。画像を開くと、その一本のプロンプトと映像に行けます。
+
+[![高原の道路](images/plateau-road.jpg)](muse-direct/portrait/06-plateau-road)
+
+**高原の道路。** 埃のついたオフロード車にもたれ、風が髪を持ち上げ、道路は山へ曲がっていきます。
+
+[![立ち襟](images/sapphire-collar.jpg)](muse-direct/portrait/02-sapphire-collar)
+
+**立ち襟。** 深い青の襟、まとめ髪。頭はほぼ動かず、目だけがカメラを追います。
+
+[![山河](images/guilin-landscape.jpg)](muse-direct/documentary/08-train-tunnel)
+
+**列車がトンネルを出たあと。** 谷、雲、曲がって流れる川。音楽を付けた完成版は [桂林の山河](with-audio/guilin-landscape) にあります。
+
+[![馬](images/horses-grassland.jpg)](muse-direct/fpv/05-horses-grassland)
+
+**草原の馬。** ドローンが水面すれすれを飛び、夕日が正面にあります。
+
+[![吹雪](images/snow-suv.jpg)](muse-direct/automotive/03-snow-suv)
+
+**吹雪のオフロード車。** 黄色い灯が雪の中から現れ、松は雪をかぶっています。
+
 ## 使い方
 
 `muse-direct/` の作品は、プロンプトを Muse に渡して生成したものです。同じ手順で作り直せます。

@@ -8,6 +8,30 @@
 
 这些提示词公开出来，是为了让大家照着学、照着做。只放成片，别人看不到方法。方法放在旁边，才有得学。后面还会继续加：用代码做的视频会连同代码一起放，讲解和教学的片子单独成一类。
 
+## 画面
+
+下面几帧是从成片里截的。点进图片，可以打开那一条的提示词和完整视频。
+
+[![高原公路](images/plateau-road.jpg)](muse-direct/portrait/06-plateau-road)
+
+**高原公路。** 她靠在一辆沾着灰的越野车上，风把头发吹起来，公路弯进远处的山里。
+
+[![中式立领](images/sapphire-collar.jpg)](muse-direct/portrait/02-sapphire-collar)
+
+**中式立领。** 深蓝色立领，头发盘起。头几乎不动，只有眼睛跟着镜头。
+
+[![山河](images/guilin-landscape.jpg)](muse-direct/documentary/08-train-tunnel)
+
+**列车冲出隧道之后。** 河谷、云和一道弯过去的河。加了背景音乐的成片在 [桂林山水](with-audio/guilin-landscape)。
+
+[![马群](images/horses-grassland.jpg)](muse-direct/fpv/05-horses-grassland)
+
+**草原上的马群。** 穿越机贴着水面飞过，夕阳在正前方。
+
+[![暴风雪](images/snow-suv.jpg)](muse-direct/automotive/03-snow-suv)
+
+**暴风雪里的越野车。** 黄灯从雪雾里开出来，松树压满了雪。
+
 ## 怎么用
 
 `muse-direct/` 里的片子，都是把提示词交给 Muse 生成的。你可以用同样的办法再做一条。

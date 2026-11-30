@@ -8,6 +8,30 @@
 
 만드는 방법을 공개한 이유는, 보기만 하는 것이 아니라 그대로 따라 만들 수 있게 하기 위해서입니다. 완성본만으로는 방법을 알 수 없습니다. 앞으로 더 올립니다. 코드로 만든 영상은 그 코드와 같이 두고, 설명과 수업 영상은 따로 둡니다.
 
+## 화면
+
+아래 프레임은 완성본에서 뽑은 것입니다. 이미지를 열면 그 편의 프롬프트와 영상으로 갑니다.
+
+[![고원 도로](images/plateau-road.jpg)](muse-direct/portrait/06-plateau-road)
+
+**고원 도로.** 먼지 앉은 오프로드 차량에 기대어 있고, 바람이 머리를 들어 올리며, 도로는 산으로 굽어 갑니다.
+
+[![하이칼라](images/sapphire-collar.jpg)](muse-direct/portrait/02-sapphire-collar)
+
+**하이칼라.** 짙은 파란색 칼라, 올림머리. 머리는 거의 움직이지 않고 눈만 카메라를 따라갑니다.
+
+[![산과 강](images/guilin-landscape.jpg)](muse-direct/documentary/08-train-tunnel)
+
+**열차가 터널을 나온 뒤.** 계곡, 구름, 굽어 흐르는 강. 음악을 넣은 완성본은 [구이린 산수](with-audio/guilin-landscape)에 있습니다.
+
+[![말떼](images/horses-grassland.jpg)](muse-direct/fpv/05-horses-grassland)
+
+**초원의 말떼.** 드론이 수면 가까이 날고, 해가 정면에 있습니다.
+
+[![눈보라](images/snow-suv.jpg)](muse-direct/automotive/03-snow-suv)
+
+**눈보라 속의 오프로드 차량.** 노란 불이 눈 속에서 나오고, 소나무는 눈을 뒤집어썼습니다.
+
 ## 사용법
 
 `muse-direct/`의 작품은 프롬프트를 Muse에 보내 만든 영상입니다. 같은 방법으로 다시 만들 수 있습니다.
