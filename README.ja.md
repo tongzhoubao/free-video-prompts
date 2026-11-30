@@ -4,27 +4,51 @@
 
 完成した映像と、その作り方を一緒に公開しています。各映像のそばに、当時のプロンプトがあります。
 
-## 内容
+技術は公開されるべきだと考えています。結果と方法の両方が見えて、はじめて互いに学べます。ここにあるのは、すでに完成して公開した作品です。プロンプトは書いたときの原文のまま置いてあります。今後も追加します。コードで作った映像はそのコードと一緒に、解説や授業の映像は別の欄に入れます。
 
-`muse-direct/` は公開済みの作品です。各フォルダに映像（`.mp4`）、プロンプト（`.txt`）、カバーまたは参考画像（`.png` / `.webp`）が入っています。
+## 見方
 
-| 種類 | 場所 | 内容 |
-| --- | --- | --- |
-| ポートレート | [`portrait/01-ferry-cabin`](muse-direct/portrait/01-ferry-cabin) | フェリー船内。トレンチコート。ゆっくり寄る |
-| ポートレート | [`portrait/02-sapphire-collar`](muse-direct/portrait/02-sapphire-collar) | 立ち襟。頭はほぼ固定し、目だけが追う |
-| ポートレート | [`portrait/06-plateau-road`](muse-direct/portrait/06-plateau-road) | 高原の道路。車にもたれる横顔 |
-| ポートレート | [`portrait/09-gentle-smile`](muse-direct/portrait/09-gentle-smile) | 縦画面。静かな表情から薄い微笑み |
-| ポートレート | [`portrait/10-quiet-emotion`](muse-direct/portrait/10-quiet-emotion) | 縦画面の接写。抑えた感情 |
-| 自動車 | [`automotive/03-snow-suv`](muse-direct/automotive/03-snow-suv) | 吹雪の山道を走る赤い車 |
-| ドキュメンタリー | [`documentary/04-mountain-pass`](muse-direct/documentary/04-mountain-pass) | 夜の吹雪を歩く登山者 |
-| ドキュメンタリー | [`documentary/08-train-tunnel`](muse-direct/documentary/08-train-tunnel) | トンネルを出て、空撮へ続く |
-| FPV | [`fpv/05-horses-grassland`](muse-direct/fpv/05-horses-grassland) | 馬の群れと草原を飛ぶドローン |
-| 舞台 | [`stage/07-backstage-to-stage`](muse-direct/stage/07-backstage-to-stage) | 楽屋から袖、そして舞台へ |
+フォルダひとつが一本です。
 
-今後追加するもの：
+- `.mp4` が完成映像
+- `.txt` がプロンプト。書き直していません
+- `.png` と `.webp` はカバーまたは参考画像。ない作品もあります
+
+先に映像を見て、そのあとプロンプトを読んでください。長さ、カメラの動き、光、人物の動作、やってはいけないことが書いてあります。どの文が画面のどの瞬間になったか、並べると分かります。
+
+## ポートレート
+
+一人、ワンカットです。顔、目、とても遅いカメラが中心で、カットで感情を作りません。
+
+- [フェリー船内](muse-direct/portrait/01-ferry-cabin)：トレンチコートと厚いマフラー、船内の自然光。ミディアムから顔の極端な寄りへ進み、最後に振り返ってレンズを見ます。
+- [立ち襟](muse-direct/portrait/02-sapphire-collar)：深い青の立ち襟、髪はまとめ髪。頭と体はほぼ固定で、目だけがカメラを追います。
+- [高原の道路](muse-direct/portrait/06-plateau-road)：埃のついたオフロード車にもたれ、遠くを見ています。レンズは見ません。ミディアムから横顔の寄りまで一定の速度で進みます。
+- [薄い微笑み](muse-direct/portrait/09-gentle-smile)：縦画面。十秒で、静かな表情から自然な薄い笑みへ。頭はほぼ動きません。参考画像があります。
+- [抑えた感情](muse-direct/portrait/10-quiet-emotion)：縦画面で顔が画面を占めます。視線がレンズからゆっくり下がります。最後はわずかな潤みだけで、涙にはしません。参考画像があります。
+
+## 自動車
+
+- [吹雪の赤いオフロード車](muse-direct/automotive/03-snow-suv)：山道、大雪、松林。遠くのカーブから現れ、レンズの近くを通過し、雪の中へ走り去ります。車体、車輪、積雪、追尾をプロンプトで固定し、途中で別の車に変わらないようにしています。
+
+## ドキュメンタリー
+
+- [夜の峠](muse-direct/documentary/04-mountain-pass)：一人が風雪の中を歩きます。背後から追い、斜め後ろへ回り、持ち上がって稲妻と峰の列を見せます。人は小さく、山は大きい。
+- [トンネルを出る](muse-direct/documentary/08-train-tunnel)：車内から窓の外を見ます。トンネルの灯が後ろへ流れ、出口で露出が上がり、カメラは窓を抜けて谷に沿う空撮になります。ハードカットはありません。
+
+## FPV
+
+- [草原の馬](muse-direct/fpv/05-horses-grassland)：ドローンは水面すれすれを後ろ向きに飛び、蹄の水しぶきを受け、二頭の間を抜け、上昇して群れと浅瀬と夕日を見せます。ワンカットで、スローはありません。
+
+## 舞台
+
+- [楽屋から舞台へ](muse-direct/stage/07-backstage-to-stage)：時間を区切った一連の流れです。鏡、衣装、通路、袖での一拍、灯がついてから舞台へ。同じ人物、同じ衣装で、暗い部屋から光の中へ出ます。
+
+## これから追加するもの
 
 - `code-generated/`：コードで作った映像と、そのコード
-- `education/`：解説、授業の映像
+- `education/`：解説と授業
+
+新しい作品も同じ置き方です。一つのフォルダに、映像と方法を入れます。
 
 ## ライセンス
 

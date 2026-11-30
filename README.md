@@ -4,27 +4,51 @@
 
 公开的影像作品和制作方法。每条成片旁边放着当时用的提示词，方便对照着学。
 
-## 内容
+技术应该公开。别人能看到结果，也能看到方法，才谈得上互相学习。我把自己已经做完、发过的片子放在这里，提示词原文一并留下。后面还会继续加：用代码做的视频会连同代码一起放，讲解和教学的片子单独成一类。
 
-`muse-direct/` 是已经发布过的 Muse 直出。一个文件夹里是成片（`.mp4`）、提示词（`.txt`）和封面或参考图（`.png` / `.webp`）。
+## 怎么看
 
-| 风格 | 位置 | 内容 |
-| --- | --- | --- |
-| 电影人像 | [`portrait/01-ferry-cabin`](muse-direct/portrait/01-ferry-cabin) | 渡轮船舱，风衣与围巾，缓慢推近 |
-| 电影人像 | [`portrait/02-sapphire-collar`](muse-direct/portrait/02-sapphire-collar) | 中式立领，头部几乎不动，只有眼睛跟随镜头 |
-| 电影人像 | [`portrait/06-plateau-road`](muse-direct/portrait/06-plateau-road) | 高原公路，侧身靠在越野车上 |
-| 电影人像 | [`portrait/09-gentle-smile`](muse-direct/portrait/09-gentle-smile) | 竖屏面部特写，从平静到淡淡微笑 |
-| 电影人像 | [`portrait/10-quiet-emotion`](muse-direct/portrait/10-quiet-emotion) | 竖屏极近特写，克制的情绪变化 |
-| 汽车 | [`automotive/03-snow-suv`](muse-direct/automotive/03-snow-suv) | 暴风雪山路，红色越野车驶过 |
-| 自然纪录 | [`documentary/04-mountain-pass`](muse-direct/documentary/04-mountain-pass) | 夜间暴风雪，独行登山者 |
-| 自然纪录 | [`documentary/08-train-tunnel`](muse-direct/documentary/08-train-tunnel) | 列车冲出隧道，穿出车窗进入航拍 |
-| FPV | [`fpv/05-horses-grassland`](muse-direct/fpv/05-horses-grassland) | 穿越机贴着马群飞过草原浅水 |
-| 舞台纪实 | [`stage/07-backstage-to-stage`](muse-direct/stage/07-backstage-to-stage) | 后台准备，走到侧幕，再登上舞台 |
+一个文件夹就是一条片子。
 
-之后会加上两类：
+- `.mp4` 是成片
+- `.txt` 是提示词，按当时写的原文保存，没有改写
+- `.png`、`.webp` 是封面或参考图，不是每条都有
 
-- `code-generated/`：代码做出来的视频，和对应的代码放在一起
-- `education/`：讲解、教学类的片子
+建议先把片子看完，再读提示词。提示词里写了时长、镜头怎么动、光线、人物做什么、哪些地方明确禁止。对照着看，能看出一句描述最后落成了画面里的哪一下。
+
+## 电影人像
+
+这几条都是单人、一镜到底。重点在脸、眼神和很慢的镜头，不靠切镜制造情绪。
+
+- [渡轮船舱](muse-direct/portrait/01-ferry-cabin)：风衣和厚围巾，船舱里的自然光。从中景慢慢推到脸的极近，最后回头看向镜头。
+- [中式立领](muse-direct/portrait/02-sapphire-collar)：深蓝色立领，头发盘起。头和身体几乎锁死，只有眼睛轻轻跟着镜头。
+- [高原公路](muse-direct/portrait/06-plateau-road)：侧身靠在一辆沾着灰的越野车上，目光看向远方，不看镜头。镜头从中景匀速推到侧脸特写。
+- [淡淡微笑](muse-direct/portrait/09-gentle-smile)：竖屏。十秒里从平静到自然的浅笑，头基本不动，表情靠眼睛和嘴角完成。需要参考图。
+- [克制的情绪](muse-direct/portrait/10-quiet-emotion)：竖屏，脸占满画面。目光从镜头上慢慢垂下去，最后只有一点湿润，不流泪。需要参考图。
+
+## 汽车
+
+- [暴风雪中的红色越野](muse-direct/automotive/03-snow-suv)：山路、大雪、松林。车从远处弯道出来，贴着镜头开过，再驶进雪雾里。提示词把车身、车轮、积雪和跟拍都写死了，避免中途换车、换色。
+
+## 自然纪录
+
+- [夜里的山口](muse-direct/documentary/04-mountain-pass)：一个登山的人顶着风雪往前走。镜头从背后跟拍，绕到侧后方，再抬起来看见闪电和一排雪山。人很小，山很大。
+- [列车冲出隧道](muse-direct/documentary/08-train-tunnel)：从车厢里看窗外。隧道灯往后掠，冲出洞口时曝光抬一下，然后镜头穿过车窗，变成沿着河谷飞的航拍。中间没有硬切。
+
+## FPV
+
+- [草原上的马群](muse-direct/fpv/05-horses-grassland)：穿越机贴着水面倒飞，马蹄溅起水花，从两匹马中间穿过，拉高之后看见整群马、浅水和夕阳。一镜到底，没有慢动作。
+
+## 舞台
+
+- [从后台走到台上](muse-direct/stage/07-backstage-to-stage)：三十分钟的分段时序压成一条。化妆镜、整理衣服、穿过通道、在侧幕停一下，灯亮了再走上台。同一个人、同一套衣服，从暗处走到光里。
+
+## 之后会加
+
+- `code-generated/`：用代码做出来的视频。成片和生成它的代码放在同一个地方。
+- `education/`：讲解、教学这一类。
+
+新的片子按同样的方式加：一个目录，里面是成片和方法。
 
 ## 许可
 

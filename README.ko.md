@@ -4,27 +4,51 @@
 
 완성된 영상과 그 만드는 방법을 함께 공개합니다. 각 영상 옆에는 당시의 프롬프트가 있습니다.
 
-## 내용
+기술은 공개되어야 한다고 생각합니다. 결과와 방법을 같이 볼 수 있어야 서로 배울 수 있습니다. 여기에는 이미 완성해서 공개한 작품을 두었고, 프롬프트는 그때 쓴 그대로입니다. 앞으로 더 올립니다. 코드로 만든 영상은 그 코드와 같이 두고, 설명과 수업 영상은 따로 둡니다.
 
-`muse-direct/`는 이미 공개한 작품입니다. 폴더마다 영상(`.mp4`), 프롬프트(`.txt`), 표지 또는 참고 이미지(`.png` / `.webp`)가 있습니다.
+## 보는 법
 
-| 종류 | 위치 | 내용 |
-| --- | --- | --- |
-| 인물 | [`portrait/01-ferry-cabin`](muse-direct/portrait/01-ferry-cabin) | 페리 선실. 트렌치코트. 천천히 다가감 |
-| 인물 | [`portrait/02-sapphire-collar`](muse-direct/portrait/02-sapphire-collar) | 하이칼라. 머리는 고정하고 눈만 따라감 |
-| 인물 | [`portrait/06-plateau-road`](muse-direct/portrait/06-plateau-road) | 고원 도로. 차량에 기댄 옆모습 |
-| 인물 | [`portrait/09-gentle-smile`](muse-direct/portrait/09-gentle-smile) | 세로 화면. 차분함에서 옅은 미소로 |
-| 인물 | [`portrait/10-quiet-emotion`](muse-direct/portrait/10-quiet-emotion) | 세로 화면 접사. 절제된 감정 |
-| 자동차 | [`automotive/03-snow-suv`](muse-direct/automotive/03-snow-suv) | 눈보라 산길의 빨간 차 |
-| 다큐멘터리 | [`documentary/04-mountain-pass`](muse-direct/documentary/04-mountain-pass) | 밤 눈보라 속의 등반자 |
-| 다큐멘터리 | [`documentary/08-train-tunnel`](muse-direct/documentary/08-train-tunnel) | 터널을 나온 뒤 항공 촬영으로 이어짐 |
-| FPV | [`fpv/05-horses-grassland`](muse-direct/fpv/05-horses-grassland) | 말떼와 초원 위를 나는 드론 |
-| 무대 | [`stage/07-backstage-to-stage`](muse-direct/stage/07-backstage-to-stage) | 분장실에서 사이드, 그리고 무대 |
+폴더 하나가 한 편입니다.
 
-앞으로 더할 것:
+- `.mp4`는 완성된 영상
+- `.txt`는 프롬프트. 다시 쓰지 않았습니다
+- `.png`와 `.webp`는 표지 또는 참고 이미지. 없는 편도 있습니다
+
+먼저 영상을 보고, 그다음 프롬프트를 읽으세요. 길이, 카메라 움직임, 빛, 인물의 동작, 하면 안 되는 것이 적혀 있습니다. 어떤 문장이 화면의 어느 순간이 됐는지 나란히 보면 알 수 있습니다.
+
+## 인물
+
+한 사람, 한 컷입니다. 얼굴, 눈, 아주 느린 카메라가 중심이고, 컷으로 감정을 만들지 않습니다.
+
+- [페리 선실](muse-direct/portrait/01-ferry-cabin): 트렌치코트와 두꺼운 머플러, 선실의 자연광. 미디엄에서 얼굴의 극접사로 다가가고, 마지막에 돌아보며 렌즈를 봅니다.
+- [하이칼라](muse-direct/portrait/02-sapphire-collar): 짙은 파란색 칼라, 올림머리. 머리와 몸은 거의 고정되고 눈만 카메라를 따라갑니다.
+- [고원 도로](muse-direct/portrait/06-plateau-road): 먼지 앉은 오프로드 차량에 기대어 먼 곳을 봅니다. 렌즈는 보지 않습니다. 미디엄에서 옆얼굴 클로즈업까지 일정한 속도로 다가갑니다.
+- [옅은 미소](muse-direct/portrait/09-gentle-smile): 세로 화면. 십 초 동안 차분한 표정에서 자연스러운 옅은 미소로. 머리는 거의 움직이지 않습니다. 참고 이미지가 있습니다.
+- [절제된 감정](muse-direct/portrait/10-quiet-emotion): 세로 화면, 얼굴이 화면을 채웁니다. 시선이 렌즈에서 천천히 내려갑니다. 마지막은 약간의 촉촉함뿐이고, 눈물로 흐르지 않습니다. 참고 이미지가 있습니다.
+
+## 자동차
+
+- [눈보라 속의 빨간 오프로드 차량](muse-direct/automotive/03-snow-suv): 산길, 큰 눈, 소나무. 멀리 굽이에서 나와 렌즈 가까이를 지나 눈 속으로 달려갑니다. 차체, 바퀴, 쌓인 눈, 추적 촬영을 프롬프트에 고정해 도중에 다른 차로 바뀌지 않게 했습니다.
+
+## 다큐멘터리
+
+- [밤의 고개](muse-direct/documentary/04-mountain-pass): 한 사람이 눈보라를 맞으며 걷습니다. 뒤에서 따라가다가 옆뒤로 돌고, 들어 올려 번개와 봉우리들을 보여 줍니다. 사람은 작고 산은 큽니다.
+- [터널을 빠져나오다](muse-direct/documentary/08-train-tunnel): 객실에서 창밖을 봅니다. 터널 불이 뒤로 흐르고, 출구에서 노출이 올라간 뒤, 카메라는 창을 통과해 계곡을 따라 나는 항공 촬영이 됩니다. 하드 컷은 없습니다.
+
+## FPV
+
+- [초원의 말떼](muse-direct/fpv/05-horses-grassland): 드론이 수면 가까이에서 뒤로 날며 말발굽의 물보라를 맞고, 두 마리 사이를 지나, 올라가 무리와 얕은 물과 저녁 해를 보여 줍니다. 한 컷이고 슬로 모션은 없습니다.
+
+## 무대
+
+- [분장실에서 무대로](muse-direct/stage/07-backstage-to-stage): 시간을 나눈 한 줄기의 흐름입니다. 거울, 옷매무새, 복도, 사이드에서의 한 박, 그리고 불이 켜진 뒤 무대. 같은 사람, 같은 옷으로 어두운 방에서 빛 속으로 나옵니다.
+
+## 앞으로 더할 것
 
 - `code-generated/`: 코드로 만든 영상과 그 코드
-- `education/`: 설명과 수업 영상
+- `education/`: 설명과 수업
+
+새 작품도 같은 방식으로 둡니다. 폴더 하나에 영상과 방법을 넣습니다.
 
 ## 라이선스
 
