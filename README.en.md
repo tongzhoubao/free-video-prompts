@@ -56,7 +56,7 @@ These are single-person shots with no cuts. The emphasis is the face, the eyes, 
 
 ## Character
 
-- [Purple general](muse-direct/character/purple-general): about 7 seconds. A person in purple armor sits at a desk writing, then covers his head with both hands. The clip includes sound effects. There is no prompt for this one yet, so only the finished video is here.
+- [Purple general](muse-direct/character/purple-general): about 7 seconds. A person in purple armor sits at a desk writing, then covers his head with both hands. The clip includes sound effects.
 
 ## After the sound is added
 

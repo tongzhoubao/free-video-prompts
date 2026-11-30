@@ -56,7 +56,7 @@
 
 ## 角色
 
-- [紫色将军](muse-direct/character/purple-general)：约 7 秒。一个穿紫色盔甲的人坐在书桌前写字，后来双手捂住头。片子里有音效。这条还没有提示词，先放成品。
+- [紫色将军](muse-direct/character/purple-general)：约 7 秒。一个穿紫色盔甲的人坐在书桌前写字，后来双手捂住头。片子里有音效。
 
 ## 配上声音之后的成片
 
