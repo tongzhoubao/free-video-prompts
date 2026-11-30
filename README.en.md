@@ -50,6 +50,10 @@ These are single-person shots with no cuts. The emphasis is the face, the eyes, 
 
 - [From the dressing room to the stage](muse-direct/stage/07-backstage-to-stage): a timed sequence. The mirror, the clothes, the corridor, a pause in the wings, then the lights and the step onto the stage. The same person and the same costume, from a dark room into the light.
 
+## Everyday
+
+- [A kitten by a rainy window](muse-direct/daily/11-rain-kitten): 30 seconds, vertical, a front-facing phone. She stands by the window holding one tabby kitten. The kitten grabs the hair tie on her wrist, climbs onto her shoulder, and comes up to the lens. It is raining outside. The prompt uses a reference image for her face, so send `rain-kitten.webp` to Muse with the prompt.
+
 ## After the sound is added
 
 `with-audio/` holds the cuts after voice or music was added. There is no prompt in these folders. To generate the picture yourself, copy a prompt from `muse-direct/` and send it to Muse.
