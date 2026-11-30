@@ -40,7 +40,7 @@ A public record of finished videos and the methods behind them. Each clip sits n
 
 ### 协议
 
-影像、图片和提示词使用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。可以学习、转载、改编，请注明出处。以后放进来的源代码使用 MIT。说明见 `LICENSE`。
+影像、图片和提示词使用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。可以学习、转载、改编，请注明出处，不能用于商业用途。以后放进来的源代码使用 Apache 2.0。说明见 `LICENSE`。
 
 ## English
 
@@ -74,7 +74,7 @@ Original numbers are kept. `.mp4` is the video, `.txt` is the prompt, `.png` and
 
 ### License
 
-Video, images, and prompts are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may study, share, and adapt them if you give credit. Source code added later is under the MIT License. See `LICENSE`.
+Video, images, and prompts are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may study, share, and adapt them if you give credit. Commercial use is not allowed. Source code added later is under the Apache License 2.0. See `LICENSE`.
 
 ## 日本語
 
@@ -108,7 +108,7 @@ Video, images, and prompts are under [CC BY 4.0](https://creativecommons.org/lic
 
 ### ライセンス
 
-映像、画像、プロンプトは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) です。学ぶ、共有する、改変することができます。出典を示してください。今後追加するソースコードは MIT です。詳細は `LICENSE` にあります。
+映像、画像、プロンプトは [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) です。学ぶ、共有する、改変することができます。出典を示してください。商用利用はできません。今後追加するソースコードは Apache 2.0 です。詳細は `LICENSE` にあります。
 
 ## 한국어
 
@@ -142,4 +142,4 @@ Video, images, and prompts are under [CC BY 4.0](https://creativecommons.org/lic
 
 ### 라이선스
 
-영상, 이미지, 프롬프트는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)입니다. 배우고, 공유하고, 바꿀 수 있습니다. 출처를 밝혀 주세요. 나중에 넣는 소스 코드는 MIT입니다. 자세한 내용은 `LICENSE`에 있습니다.
+영상, 이미지, 프롬프트는 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)입니다. 배우고, 공유하고, 바꿀 수 있습니다. 출처를 밝혀 주세요. 상업적 이용은 할 수 없습니다. 나중에 넣는 소스 코드는 Apache 2.0입니다. 자세한 내용은 `LICENSE`에 있습니다.
