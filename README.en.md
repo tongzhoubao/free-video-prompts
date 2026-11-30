@@ -8,7 +8,7 @@ Work like this should be public. Seeing the result and the method together is wh
 
 ## How to read a folder
 
-One folder is one piece.
+One folder is one piece. Files use the piece name, so the ferry shot is `ferry-cabin.mp4`, `ferry-cabin.txt`, and `ferry-cabin.webp`.
 
 - `.mp4` is the finished video
 - `.txt` is the prompt, saved as written
