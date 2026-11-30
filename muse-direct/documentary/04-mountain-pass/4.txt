@@ -1,0 +1,31 @@
+Create a 15-second cinematic, photorealistic documentary video.
+
+A violent storm at night. A lone mountaineer wearing a black technical outdoor jacket is crossing a snow-covered mountain pass at an altitude of 4,000 meters. Fierce winds whip up swirling snow and icy mist around him. In the distance, flashes of lightning illuminate endless, towering snow-covered mountain peaks.
+
+**ONE CONTINUOUS SHOT — NO CUTS, NO TRANSITIONS, NO JUMP CUTS, NO SKIPPED FRAMES.**
+
+The camera begins with a low-angle tracking shot from behind the mountaineer, following his movement as he struggles forward through the storm. Use windblown snow in the foreground to create a strong sense of spatial depth and atmospheric perspective.
+
+The camera then performs an extremely smooth, professional Steadicam-style movement, gradually circling toward the rear three-quarter side of the mountaineer. Use a long telephoto lens to compress the distance between the foreground and the distant mountain landscape, capturing the physical details of his exhausting struggle against the extreme weather.
+
+The camera slowly tilts upward, moving beyond the mountaineer's shoulder to reveal a dramatic lightning strike cutting across the night sky. The lightning briefly illuminates an endless series of snow-covered mountain peaks stretching all the way to the horizon.
+
+Finally, the camera settles into a stable composition, holding on the tiny, solitary silhouette of the mountaineer against the immense and overwhelming mountain landscape, emphasizing the isolation, scale, and power of nature.
+
+### CINEMATOGRAPHY & VISUAL STYLE
+
+Top-tier natural history documentary cinematography. IMAX cinematic image quality. Physically accurate lighting and atmospheric effects. Natural motion blur. Cinematic high dynamic range. Precise exposure control. Cold blue-gray color grading. Realistic snow particles, wind-driven ice crystals, and water droplets on the camera lens. Subtle, organic film grain.
+
+Camera movement must convey realistic physical weight, inertia, and subtle handheld breathing. Professional continuous focus tracking. Clearly defined foreground, midground, and background layers. Exceptional environmental depth and visual immersion. Epic yet authentic documentary realism.
+
+### CAMERA & TECHNICAL SPECIFICATIONS
+
+- Duration: 15 seconds.
+- Aspect ratio: 2.39:1 widescreen cinematic format.
+- Resolution: 4K.
+- Frame rate: 24 FPS.
+- Lens characteristics: Realistic optical depth of field and natural telephoto compression.
+- Camera movement: Continuous professional tracking and Steadicam-style movement.
+- Visual quality: Photorealistic, cinematic, documentary-grade realism.
+
+The final result must feel like genuine footage captured by a professional expedition documentary film crew in an actual extreme-weather environment, not a computer-generated fantasy scene.

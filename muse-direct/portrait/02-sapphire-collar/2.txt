@@ -1,0 +1,185 @@
+# Cinematic Oriental Female Portrait — Ultra-Photorealistic Film Cinematography
+
+Create an approximately 7-second ultra-photorealistic cinematic portrait video.
+
+The subject is a beautiful young East Asian woman wearing an elegant deep sapphire-blue traditional Chinese high-collar garment with subtle, delicate light-colored embroidery.
+
+Her long black hair is neatly gathered into an elegant updo, with a few naturally loose strands around her temples and cheeks.
+
+Her facial features are refined yet realistic, with naturally textured skin, expressive dark eyes, delicate eyelashes, realistic lips, and subtle facial details.
+
+She stands in an atmospheric outdoor environment with a softly blurred deep teal and dark blue background. A few warm amber highlights appear in the distance, creating beautiful cinematic bokeh.
+
+The overall mood is elegant, mysterious, intimate, and emotionally captivating.
+
+---
+
+## 1. CHARACTER PERFORMANCE & TIMELINE
+
+### 0–1.5 seconds — Three-quarter profile, already looking toward the camera
+
+Begin with an intimate close-up framing from the shoulders upward.
+
+The woman’s body is slightly turned away from the camera, and her head remains in a stable, elegant three-quarter profile.
+
+Her face angle and head position must remain essentially unchanged throughout the shot.
+
+She is already looking toward the camera with her eyes, but not in a fully frontal way. Her gaze is soft, calm, and subtly mysterious.
+
+A gentle breeze moves several loose strands of hair across her cheek and the bridge of her nose.
+
+The camera begins a very subtle cinematic movement: a slow, almost imperceptible lateral drift combined with a minimal push-in.
+
+### 1.5–3.5 seconds — Eyes subtly following the camera
+
+As the camera continues its gentle movement, the woman does **not** turn her head.
+
+Her shoulders, neck, and head remain stable.
+
+Only her eyes shift subtly to follow the camera’s movement.
+
+Her gaze tracks the lens in a natural and restrained way, without exaggerated motion.
+
+Loose strands of hair continue moving gently in the breeze.
+
+Her expression remains calm, composed, and authentic.
+
+No smile change, no head turn, no dramatic facial movement.
+
+### 3.5–5.5 seconds — Sustained eye connection
+
+The camera continues its slight movement while maintaining the same overall three-quarter composition.
+
+The woman still does **not** rotate her head or return to a frontal pose.
+
+Her eyes remain engaged with the camera, creating a quiet and emotionally captivating connection.
+
+Her facial muscles remain relaxed, with only subtle natural micro-expressions.
+
+Maintain precise focus on her eyes, revealing realistic catchlights, fine eyelashes, natural skin texture, and delicate facial details.
+
+### 5.5–7 seconds — Final held portrait
+
+The camera movement gradually settles.
+
+The woman’s head angle remains unchanged.
+
+She continues to hold a steady, calm gaze toward the lens only with her eyes, while her face stays in the same elegant three-quarter orientation.
+
+A gentle breeze continues to move the loose strands of hair around her face.
+
+End on a beautifully composed, sharply focused portrait with a calm, captivating expression.
+
+The shot must remain continuous, with no cuts, no transitions, and no abrupt pose changes.
+
+---
+
+## 2. CRITICAL PERFORMANCE CONSTRAINTS
+
+This is extremely important:
+
+- The woman must **not** turn her head toward the camera.
+- The woman must **not** gradually face front.
+- The woman must **not** chase the camera by rotating her neck or shoulders.
+- Her body pose and head angle remain almost locked throughout the shot.
+- Only the **eyes** subtly track the camera’s movement.
+- The final frame must still preserve the original three-quarter profile feeling.
+- The performance should feel like a real actress holding a pose while her gaze gently follows the lens.
+
+---
+
+## 3. CINEMATOGRAPHY & CAMERA LANGUAGE
+
+Use the visual language of high-end cinematic portrait photography.
+
+- 85mm or 100mm portrait telephoto lens aesthetics.
+- Wide aperture and naturally shallow depth of field.
+- Beautiful optical background bokeh.
+- Extremely slow and subtle camera movement.
+- A slight lateral drift combined with a minimal push-in.
+- The camera never swings fully to the front.
+- The shot must preserve the off-center, three-quarter composition.
+- Precise continuous eye tracking and focus retention.
+- Natural optical depth of field, not artificial digital blur.
+- Sharp facial details with a softly defocused background.
+- Elegant close-up composition emphasizing the eyes and facial expression.
+- Preserve subtle details of the shoulders, collar, embroidery, and hairstyle.
+
+Camera movement should feel physically realistic, with natural inertia and controlled cinematic precision.
+
+No sudden zooming, no aggressive orbiting, no unnecessary camera movement, and no artificial stabilization artifacts.
+
+---
+
+## 4. LIGHTING & ENVIRONMENT
+
+Use sophisticated cinematic natural lighting with subtle controlled fill light.
+
+A soft, warm key light gently illuminates the woman’s face, creating natural highlights across her cheeks, nose, and forehead.
+
+The background features deep teal, dark blue, and muted green tones, contrasted by subtle warm amber bokeh highlights.
+
+A delicate rim light separates the dark hair from the background.
+
+Maintain realistic light falloff, physically accurate reflections, and natural skin highlights.
+
+Avoid overexposure, excessive beauty filters, artificial skin smoothing, or overly dramatic lighting.
+
+---
+
+## 5. ULTRA-REALISTIC HUMAN DETAILS
+
+This is the highest-priority requirement.
+
+The woman must look like a real person captured by a professional cinema camera, not a CGI character, plastic doll, or AI-generated beauty portrait.
+
+Emphasize:
+
+- Natural skin texture with subtle visible pores.
+- Realistic eye reflections and delicate catchlights.
+- Individual eyelashes and naturally detailed eyebrows.
+- Authentic lip texture.
+- Subtle facial micro-details.
+- Realistic light transitions across the forehead, nose, and cheeks.
+- Individually distinguishable hair strands.
+- Physically believable wind-driven hair movement.
+- Authentic fabric texture and embroidery details.
+
+Preserve a convincing sense of human presence and life in every frame.
+
+---
+
+## 6. NEGATIVE CONSTRAINTS
+
+Strictly avoid:
+
+- Head turning toward the camera.
+- The face gradually returning to a fully frontal angle.
+- Neck rotation that follows the camera.
+- Shoulder movement or pose shifting.
+- Facial identity drift.
+- Changes in facial proportions.
+- Flickering or distorted eyes.
+- Plastic-looking skin or excessive beauty smoothing.
+- Hair disappearing or unnaturally passing through the face.
+- Abrupt head movements.
+- Exaggerated smiling or sadness.
+- Excessive blinking or unnatural mouth movements.
+- Sudden background changes.
+- Unmotivated camera shake.
+- Cuts, transitions, or discontinuous motion.
+- Changes in hairstyle or clothing.
+- Subtitles, text, logos, or watermarks.
+
+---
+
+## FINAL CREATIVE DIRECTION
+
+The final result should not look like a conventional AI-generated animation.
+
+It should feel like a genuine cinematic portrait captured by an experienced film cinematographer using a high-end cinema camera in a real environment.
+
+Prioritize extraordinary realism, subtle emotional expression, natural wind movement, beautiful optical depth, and sophisticated cinematic lighting.
+
+**The key idea is: the camera moves slightly, the woman’s head stays almost still, and only her eyes gently follow the lens. Less movement, more realism.**
+Important: The woman must not turn her head toward the camera. Her head angle remains almost fixed throughout the shot. Only her eyes subtly track the camera movement.

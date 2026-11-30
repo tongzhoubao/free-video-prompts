@@ -1,0 +1,180 @@
+# Cinematic Snowstorm Off-Road SUV Sequence — Ultra-Photorealistic Automotive Cinematography
+
+Create an approximately 10-second ultra-photorealistic cinematic automotive sequence.
+
+The scene takes place on a remote, winding alpine mountain road during a heavy winter snowstorm.
+
+The narrow mountain road is surrounded by towering snow-covered pine trees. Distant mountain slopes disappear into dense atmospheric snow and fog. Heavy snow falls continuously, while strong winter winds sweep fine snow particles across the road.
+
+A rugged red off-road SUV drives through the snow-covered mountain road.
+
+The vehicle features a realistic red metallic body, a black roof rack, yellow auxiliary roof lights, a rear-mounted spare tire, and white alloy wheels. Its headlights emit a warm yellow glow, cutting through the falling snow.
+
+Maintain exactly the same vehicle identity, body proportions, color, roof accessories, wheels, and rear equipment throughout the entire sequence. No visible brand logos or text.
+
+## 1. ACTION & SHOT TIMELINE
+
+### 0–2.5 seconds — The SUV emerges through the snowstorm
+
+Begin with a low-angle, wide establishing shot from the roadside of a winding alpine mountain road.
+
+A red off-road SUV gradually emerges from a distant bend on the left side of the frame.
+
+Its two bright yellow headlights cut through the dense snowfall, creating visible beams in the atmospheric snow haze.
+
+The vehicle approaches the camera at a controlled but confident speed.
+
+Its front wheels naturally adjust to the curvature of the road. The suspension subtly reacts to the uneven snow-covered surface.
+
+The camera initially remains positioned beside the road, capturing the approaching vehicle with a stable cinematic telephoto perspective.
+
+### 2.5–4 seconds — The vehicle passes close to the camera
+
+The SUV approaches and passes directly across the foreground from left to right.
+
+The camera performs a fast but exceptionally smooth horizontal tracking pan, following the vehicle as it passes.
+
+Reveal the following details:
+
+- Realistic red metallic automotive paint.
+- Black roof rack and yellow auxiliary lights.
+- Snow accumulation on the windows and body panels.
+- Rapidly rotating wheels and white alloy rims.
+- Snow particles spraying outward from the tires.
+
+As the vehicle passes close to the lens, create natural motion blur and strong environmental parallax.
+
+Camera movement must have realistic physical inertia, like a professional automotive cinematographer tracking a fast-moving vehicle.
+
+### 4–6 seconds — Transition to a rear three-quarter tracking view
+
+As the vehicle moves past the camera, smoothly complete the camera pan and transition from a side view to a rear three-quarter perspective.
+
+Clearly reveal the rear-mounted spare tire, rear bodywork, and glowing red taillights.
+
+The SUV continues forward along the snowy road, with its rear tires throwing loose snow backward into a natural drifting snow plume.
+
+The camera follows from behind at a low tracking angle.
+
+### 6–10 seconds — Driving into the snowy forest
+
+The camera gradually increases its distance from the vehicle, transitioning into a wider rear-following composition.
+
+The red SUV remains near the lower center of the frame as it follows the winding alpine road deeper into the snow-covered forest.
+
+A red-and-white roadside metal guardrail becomes visible along the right side of the road.
+
+Dense snow-covered pine trees surround both sides of the road.
+
+The vehicle gradually becomes smaller in the frame as it drives farther away.
+
+Its tires leave continuous, realistic tracks in the fresh snow.
+
+The distant mountain forest gradually disappears into heavy snowfall and atmospheric fog, while the vehicle remains recognizable.
+
+End with a powerful cinematic wide shot of the red SUV disappearing into the vast snowy mountain landscape.
+
+## 2. REALISTIC VEHICLE PHYSICS
+
+Vehicle motion must follow believable real-world physics.
+
+- All four wheels rotate continuously and naturally.
+- Tires maintain realistic contact and traction with the snow-covered road.
+- Loose snow sprays naturally from the tires according to vehicle speed.
+- The body exhibits realistic momentum during acceleration and cornering.
+- Suspension compression and rebound respond naturally to uneven terrain.
+- Steering angles remain physically plausible.
+- Tire tracks match the actual wheel positions and driving trajectory.
+- Snow plumes gradually expand and dissipate behind the moving vehicle.
+
+No floating, teleportation, clipping, impossible drifting, or unrealistic vehicle deformation.
+
+## 3. ENVIRONMENT & SNOWSTORM SIMULATION
+
+Create a physically convincing winter mountain environment.
+
+- Dense snowfall with multiple particle sizes and depths.
+- Foreground snowflakes move quickly across the lens.
+- Midground snowflakes become visible in the vehicle headlights.
+- Distant snowfall blends naturally into atmospheric mountain fog.
+- Heavy snow accumulation on pine branches.
+- Natural snowbanks along both sides of the road.
+- Tire-generated snow spray blends seamlessly with the surrounding snowfall.
+- Distant mountain slopes remain partially visible through the atmospheric haze.
+
+The snow must feel three-dimensional and physically integrated into the environment, not like a flat particle overlay.
+
+## 4. CINEMATIC CAMERA LANGUAGE
+
+Use the visual language of premium automotive commercials combined with high-end natural documentary cinematography.
+
+- Low-angle roadside establishing shot.
+- Cinematic telephoto compression during the vehicle approach.
+- Smooth horizontal tracking pan as the SUV passes.
+- Low-angle rear-follow tracking shot.
+- Realistic camera inertia and natural motion blur.
+- Strong foreground, midground, and background separation.
+- Consistent focus on the moving vehicle.
+- Natural spatial parallax.
+- No exaggerated digital zooming.
+- No impossible drone movements or instantaneous camera repositioning.
+
+Camera movements should feel professionally operated, physically believable, and visually connected.
+
+## 5. COLOR GRADING & LIGHTING
+
+Use a cold, atmospheric blue-gray winter cinematic color palette.
+
+The sky, snow-covered road, and forest should feature natural desaturated blue-gray tones.
+
+The red SUV becomes the primary visual focal point.
+
+Warm yellow headlights and red taillights create subtle color contrast against the cold winter environment.
+
+Maintain realistic exposure and highlight detail in the snow. Avoid completely blown-out white surfaces.
+
+The vehicle paint should exhibit physically accurate reflections, snow accumulation, moisture, and surface texture.
+
+The overall aesthetic should resemble a high-budget IMAX winter automotive commercial.
+
+## 6. SOUND DESIGN
+
+If audio generation is supported, include:
+
+- Realistic engine sound.
+- Tires crunching and compressing fresh snow.
+- Natural wind noise as the vehicle passes the camera.
+- Continuous atmospheric mountain wind.
+- A subtle increase in sound intensity as the SUV passes the camera.
+
+No dialogue, narration, or unnecessary sound effects.
+
+## 7. TECHNICAL SPECIFICATIONS & NEGATIVE CONSTRAINTS
+
+- Duration: approximately 10 seconds.
+- Aspect ratio: 16:9 widescreen.
+- Resolution: 4K preferred.
+- Frame rate: 24 FPS.
+- Ultra-photorealistic cinematic rendering.
+
+Strictly avoid:
+
+- Vehicle identity or color changes.
+- Wheels stopping or deforming.
+- Floating or teleporting vehicles.
+- Tires losing contact with the road.
+- Flat, artificial-looking snowfall.
+- Sudden changes in road geometry or tree positions.
+- Impossible drifting or vehicle movements.
+- Flickering, frame jumps, or unstable geometry.
+- Subtitles, text, watermarks, or brand logos.
+
+## FINAL CREATIVE DIRECTION
+
+This is not a simple animated driving scene.
+
+It should feel like genuine winter automotive footage captured by a professional film crew standing beside a remote alpine road during a severe snowstorm.
+
+The audience should experience the complete visual journey: a red off-road SUV emerging from a distant snowy bend, approaching the camera, passing close to the lens, and finally disappearing into a vast snow-covered mountain forest.
+
+**Prioritize realistic vehicle physics, physically convincing snow simulation, sophisticated camera tracking, atmospheric depth, and extraordinary cinematic realism.**
