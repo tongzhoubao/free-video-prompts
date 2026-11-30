@@ -54,6 +54,10 @@ These are single-person shots with no cuts. The emphasis is the face, the eyes, 
 
 - [A kitten by a rainy window](muse-direct/daily/11-rain-kitten): 30 seconds, vertical, a front-facing phone. She stands by the window holding one tabby kitten. The kitten grabs the hair tie on her wrist, climbs onto her shoulder, and comes up to the lens. It is raining outside. The prompt uses a reference image for her face, so send `rain-kitten.webp` to Muse with the prompt.
 
+## Character
+
+- [Purple general](muse-direct/character/purple-general): about 7 seconds. A person in purple armor sits at a desk writing, then covers his head with both hands. The clip includes sound effects. There is no prompt for this one yet, so only the finished video is here.
+
 ## After the sound is added
 
 `with-audio/` holds the cuts after voice or music was added. There is no prompt in these folders. To generate the picture yourself, copy a prompt from `muse-direct/` and send it to Muse.
