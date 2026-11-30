@@ -52,7 +52,7 @@
 这几条都是单人、一镜到底。重点在脸、眼神和很慢的镜头，不靠切镜制造情绪。
 
 - [渡轮船舱](muse-direct/portrait/01-ferry-cabin)：风衣和厚围巾，船舱里的自然光。从中景慢慢推到脸的极近，最后回头看向镜头。
-- [中式立领](muse-direct/portrait/02-sapphire-collar)：深蓝色立领，头发盘起。头和身体几乎锁死，只有眼睛轻轻跟着镜头。
+- [中式立领](muse-direct/portrait/02-sapphire-collar)：深蓝色立领，头发盘起。头和身体几乎锁死，只有眼睛轻轻跟着镜头。同一目录里的 `sapphire-collar-with-audio.mp4` 是配过声音的成片。
 - [高原公路](muse-direct/portrait/06-plateau-road)：侧身靠在一辆沾着灰的越野车上，目光看向远方，不看镜头。镜头从中景匀速推到侧脸特写。
 - [淡淡微笑](muse-direct/portrait/09-gentle-smile)：竖屏。十秒里从平静到自然的浅笑，头基本不动，表情靠眼睛和嘴角完成。需要参考图。
 - [克制的情绪](muse-direct/portrait/10-quiet-emotion)：竖屏，脸占满画面。目光从镜头上慢慢垂下去，最后只有一点湿润，不流泪。需要参考图。

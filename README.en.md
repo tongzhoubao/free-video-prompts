@@ -52,7 +52,7 @@ Files use the piece name. The ferry shot is `ferry-cabin.mp4`, `ferry-cabin.txt`
 These are single-person shots with no cuts. The emphasis is the face, the eyes, and a very slow camera.
 
 - [Ferry cabin](muse-direct/portrait/01-ferry-cabin): a trench coat and a heavy scarf, daylight inside the cabin. The shot pushes from a medium view to an extreme close-up, then she looks back at the lens.
-- [High collar](muse-direct/portrait/02-sapphire-collar): a deep blue collar, hair pinned up. The head and body stay almost locked. Only the eyes follow the camera.
+- [High collar](muse-direct/portrait/02-sapphire-collar): a deep blue collar, hair pinned up. The head and body stay almost locked. Only the eyes follow the camera. `sapphire-collar-with-audio.mp4` in the same folder is the cut with sound.
 - [Highland road](muse-direct/portrait/06-plateau-road): she leans against a dusty off-road vehicle and looks into the distance, not at the lens. The camera pushes evenly from a medium view to a profile close-up.
 - [A slight smile](muse-direct/portrait/09-gentle-smile): vertical. Over ten seconds the face moves from calm to a small natural smile. The head stays still. Uses a reference image.
 - [Held-back feeling](muse-direct/portrait/10-quiet-emotion): vertical, the face filling the frame. The eyes leave the lens and lower. At the end there is a little moisture, not a tear. Uses a reference image.
