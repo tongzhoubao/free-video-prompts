@@ -2,7 +2,7 @@
 
 [中文](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-Free, open-source prompts for making videos.
+Free, open-source prompts for making videos, with reusable image prompts as well.
 
 Copy a prompt and send it to Muse to generate a video. The MP4 in the same folder is what that prompt produced, so you can compare the picture. The prompts and the finished videos are free to download.
 
@@ -47,6 +47,12 @@ Files use the piece name. The ferry shot is `ferry-cabin.mp4`, `ferry-cabin.txt`
 - `.mp4` is the finished video, a reference for what the prompt produced
 - `.png` and `.webp` are a cover or a reference image, when the piece has one. Attach it when the prompt asks for a reference image
 
+## Image prompts
+
+`image-prompts/` keeps image prompts beside their generated results, so the subject, framing, and texture can be compared directly.
+
+- [Portraits across ages](image-prompts/portrait/age-portraits): seven examples made from one extreme-close-up cinematic portrait prompt by changing age, nationality, and gender. The prompt keeps natural skin, eyes, pores, fine hair, and facial structure.
+
 ## Portraits
 
 These are single-person shots with no cuts. The emphasis is the face, the eyes, and a very slow camera.
@@ -77,6 +83,7 @@ These are single-person shots with no cuts. The emphasis is the face, the eyes, 
 ## Everyday
 
 - [A kitten by a rainy window](muse-direct/daily/11-rain-kitten): 30 seconds, vertical, a front-facing phone. She stands by the window holding one tabby kitten. The kitten grabs the hair tie on her wrist, climbs onto her shoulder, and comes up to the lens. It is raining outside. The prompt uses a reference image for her face, so send `rain-kitten.webp` to Muse with the prompt.
+- [Playing with a kitten in bed](muse-direct/daily/12-playful-kitten): 30 seconds, vertical, in three continuous sections. A woman lies on the bed while one tabby kitten plays with the duvet, her hair, and the pillow. The camera stays in a close front-facing phone view. Uses a reference image.
 
 ## Character
 
@@ -89,6 +96,10 @@ These are single-person shots with no cuts. The emphasis is the face, the eyes, 
 - [One reel, landscape and portrait](with-audio/muse-reel): the same voiced cut. `landscape.mp4` is 16:9, about 20 seconds, several landscape portraits cut together, including the highland road and the high collar. `portrait.mp4` is that same cut in a 9:16 frame, with black bars above and below.
 - [Face close-up](with-audio/face-close-up): vertical. The eyes lower, then she smiles slightly. With voice.
 - [Guilin landscape](with-audio/guilin-landscape): the mountains and river after the train leaves the tunnel, with background music. The picture belongs with the prompt in [Out of the tunnel](muse-direct/documentary/08-train-tunnel).
+- [From the dressing room to the stage](with-audio/backstage-to-stage): makeup, costume, the backstage corridor, and the walk into stage light. The picture belongs with [From the dressing room to the stage](muse-direct/stage/07-backstage-to-stage).
+- [A pass at night](with-audio/mountain-pass): a climber moving through wind, snow, and lightning. The picture belongs with [A pass at night](muse-direct/documentary/04-mountain-pass).
+- [Horses on grassland](with-audio/horses-grassland): the scored cut of the FPV flight beside the herd and water. The picture belongs with [Horses on grassland](muse-direct/fpv/05-horses-grassland).
+- [Playing with a kitten in bed](with-audio/playful-kitten): the scored cut of the woman and tabby kitten on the bed. The picture belongs with [Playing with a kitten in bed](muse-direct/daily/12-playful-kitten).
 
 ## Coming later
 

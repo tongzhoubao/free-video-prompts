@@ -2,7 +2,7 @@
 
 [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-免费、开源的视频提示词。
+免费、开源的视频提示词，也收录可直接复用的图像提示词。
 
 把一条提示词整段复制，发给 Muse，就可以生成视频。同一文件夹里的 MP4 是这条提示词做出的成品，用来对照画面。提示词和成品都可以免费下载。
 
@@ -47,6 +47,12 @@
 - `.mp4` 是成品，给生成结果做参考
 - `.png`、`.webp` 是封面或参考图，不是每条都有。提示词要求参考图时，用这一张
 
+## 图像提示词
+
+`image-prompts/` 里保存图像提示词和对应的生成结果，方便直接比较人物、构图和质感。
+
+- [不同年龄的人物肖像](image-prompts/portrait/age-portraits)：同一套极近距离电影人像提示词，替换年龄、国籍和性别后得到的七组示例。保留真实皮肤、眼睛、毛孔、细小汗毛和自然面部结构。
+
 ## 电影人像
 
 这几条都是单人、一镜到底。重点在脸、眼神和很慢的镜头，不靠切镜制造情绪。
@@ -77,6 +83,7 @@
 ## 日常
 
 - [雨天窗边的小猫](muse-direct/daily/11-rain-kitten)：竖屏 30 秒，手机前置镜头。女人靠窗抱着一只虎斑小猫，小猫去抓她手腕上的发圈，再爬到肩膀上凑近镜头。窗外在下雨。提示词要求用参考图锁定她的长相，生成时把同目录的 `rain-kitten.webp` 一起发给 Muse。
+- [床上逗猫](muse-direct/daily/12-playful-kitten)：竖屏 30 秒，分成三个连续段落。女人趴在床上陪虎斑小猫玩被子、头发和枕头，镜头始终保持近距离手机自拍视角。需要参考图。
 
 ## 角色
 
@@ -89,6 +96,10 @@
 - [同一条合集，横屏和竖屏](with-audio/muse-reel)：内容相同，都带配音。`landscape.mp4` 是 16:9，约 20 秒，几条横屏人像接在一起，里面有高原公路和中式立领。`portrait.mp4` 是同一条放进 9:16，画面上下留黑边。
 - [面部特写](with-audio/face-close-up)：竖屏。从目光垂下到浅浅一笑，带配音。
 - [桂林山水](with-audio/guilin-landscape)：列车驶出隧道之后的山河，加了背景音乐。画面对应 [列车冲出隧道](muse-direct/documentary/08-train-tunnel) 那条提示词。
+- [从后台走到台上](with-audio/backstage-to-stage)：化妆、整理服装、穿过后台，再走到舞台灯光下。画面对应 [从后台走到台上](muse-direct/stage/07-backstage-to-stage) 的提示词。
+- [夜里的山口](with-audio/mountain-pass)：登山者在风雪和闪电中的山口前行。画面对应 [夜里的山口](muse-direct/documentary/04-mountain-pass) 的提示词。
+- [草原上的马群](with-audio/horses-grassland)：穿越机贴近马群和水面飞行的配乐版。画面对应 [草原上的马群](muse-direct/fpv/05-horses-grassland) 的提示词。
+- [床上逗猫](with-audio/playful-kitten)：女人和虎斑小猫在床上互动的配乐版。画面对应 [床上逗猫](muse-direct/daily/12-playful-kitten) 的提示词。
 
 ## 之后会加
 
