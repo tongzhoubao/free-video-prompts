@@ -34,7 +34,7 @@ These frames are taken from the finished videos. Open an image to reach that pie
 
 [Santa's Maybach](muse-direct/automotive/04-maybach-christmas)
 
-**Santa's Maybach.** Santa guides a helicopter lowering a silver Maybach onto a snowy rooftop. The folder keeps the original video, the music-backed cut, and the generation prompt.
+**Santa's Maybach.** Santa guides a helicopter lowering a silver Maybach onto a snowy rooftop. The original video and prompt are in `muse-direct`; the music-backed cut is in [Santa's Maybach](with-audio/maybach-christmas).
 
 ## How to use one
 
