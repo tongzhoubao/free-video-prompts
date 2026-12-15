@@ -32,7 +32,7 @@
 
 **暴风雪里的越野车。** 黄灯从雪雾里开出来，松树压满了雪。
 
-[圣诞老人开迈巴赫](muse-direct/automotive/04-maybach-christmas)
+[![圣诞老人开迈巴赫](images/maybach-christmas.png)](muse-direct/automotive/04-maybach-christmas)
 
 **圣诞老人开迈巴赫。** 圣诞老人指挥直升机吊运银色迈巴赫，在雪夜屋顶降落。原始视频和提示词在 `muse-direct`，带背景音乐的成片在 [圣诞老人开迈巴赫](with-audio/maybach-christmas)。
 

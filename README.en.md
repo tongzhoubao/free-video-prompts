@@ -32,7 +32,7 @@ These frames are taken from the finished videos. Open an image to reach that pie
 
 **An off-road vehicle in a snowstorm.** Yellow lights come out of the snow. The pines are heavy with it.
 
-[Santa's Maybach](muse-direct/automotive/04-maybach-christmas)
+[![Santa's Maybach](images/maybach-christmas.png)](muse-direct/automotive/04-maybach-christmas)
 
 **Santa's Maybach.** Santa guides a helicopter lowering a silver Maybach onto a snowy rooftop. The original video and prompt are in `muse-direct`; the music-backed cut is in [Santa's Maybach](with-audio/maybach-christmas).
 
